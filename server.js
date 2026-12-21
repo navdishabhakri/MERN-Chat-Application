@@ -40,8 +40,7 @@ app.use("/api/messages", messageRouter);
 //   res.json({
 //     project: "MERN Chat App using Socket.IO",
 //     message: "Welcome to MERN Chat Application",
-//     developedBy: "MasynTech",
-//     website: "www.masynctech.com",
+//    
 //   });
 // });
 
